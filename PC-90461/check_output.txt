@@ -1,0 +1,5 @@
+PASS symbol, operator decomposition and slack
+PASS radial differentiation, coefficient signs and boundary value
+PASS radius ratio, expansion and uniform improvement
+PASS negative controls: mixed term sign and omitted radial term
+PASS all symbolic checks

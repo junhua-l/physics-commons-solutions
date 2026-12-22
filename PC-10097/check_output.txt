@@ -1,0 +1,9 @@
+N = 151 certified distinct minima >= 98 smallest bin = 103765714692745 largest bin = 103769400916915
+N = 180 certified distinct minima >= 109 smallest bin = 148670999275254 largest bin = 148677217736590
+N = 200 certified distinct minima >= 155 smallest bin = 184388427175304 largest bin = 184394157564690
+PASS 362 certificates
+N = 151 integer energy checks = 98 minimum bin step = 132576
+N = 180 integer energy checks = 109 minimum bin step = 1292949
+N = 200 integer energy checks = 155 minimum bin step = 151791
+PASS integer audit
+PASS negative controls: anchor, collision, displacement, energy bin, zero factor
